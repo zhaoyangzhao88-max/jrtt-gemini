@@ -1,0 +1,68 @@
+{
+  "mode": "长文录入模式",
+  "material_card": "analyses\\scraped_source.txt",
+  "material_card_type": "scraped_source.txt",
+  "selected_angle": "A",
+  "selected_word_count": 1500,
+  "selected_tone": "微软雅黑泥土大白话",
+  "selected_title": "搜索关键词嵌入**：为什么、是什么、怎么办",
+  "quality_action": "auto_fix_ai_style_and_export_clean_word",
+  "pause_point_1_completed_at": "2026-07-02T00:07:34.494Z",
+  "updated_at": "2026-07-02T00:12:15.857Z",
+  "selected_title_index": 1,
+  "ai_recommended_title_index": 1,
+  "ai_recommended_title": "搜索关键词嵌入**：为什么、是什么、怎么办",
+  "title_pool": [
+    {
+      "index": 1,
+      "title": "搜索关键词嵌入**：为什么、是什么、怎么办",
+      "role": "ai_recommended"
+    },
+    {
+      "index": 2,
+      "title": "三段式拆解**：`高考志愿填报季` + `为什么降级转专业` + `成了大学生逃命路`",
+      "role": "candidate"
+    },
+    {
+      "index": 3,
+      "title": "公式**：F10 — 站队争议 + F1 — 数字冲击",
+      "role": "candidate"
+    }
+  ],
+  "title_backup_pool": [
+    {
+      "index": 2,
+      "title": "三段式拆解**：`高考志愿填报季` + `为什么降级转专业` + `成了大学生逃命路`"
+    },
+    {
+      "index": 3,
+      "title": "公式**：F10 — 站队争议 + F1 — 数字冲击"
+    }
+  ],
+  "title_switch_rule": "首发使用主标题；发布 2 小时后点击率 < 5% 切换备用 1；备用 1 再跑 2 小时仍 < 5% 或评论区出现标题疲劳信号时切换备用 2；24h 内最多切换 2 次。",
+  "pause_point_2_completed_at": "2026-07-02T00:12:15.856Z",
+  "quality_action_label": "1",
+  "quality_scores": {
+    "fatal": {
+      "label": "致命层",
+      "score": 5,
+      "max": 5,
+      "text": "致命层：5/5"
+    },
+    "core": {
+      "label": "核心层",
+      "score": 7,
+      "max": 7,
+      "text": "核心层：7/7"
+    },
+    "bonus": {
+      "label": "加分层",
+      "score": 5,
+      "max": 5,
+      "text": "加分层：5/5"
+    }
+  },
+  "quality_report_path": "analyses\\test-agent4-quality-report.md",
+  "pause_point_3_completed_at": "2026-07-01T23:30:51.008Z",
+  "material_card_source": "用户直接录入"
+}

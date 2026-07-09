@@ -1,0 +1,38 @@
+# 依赖包
+node_modules/
+
+# 爬虫与标题本地缓存目录
+.firecrawl/
+
+# 降级输出目录（防止意外提交生成物）
+output/
+
+# 个人分析报告输出目录
+# 注意：final-system-audit-report.md 为审计交付物，需纳入 Git
+# 其他临时分析文件仍建议手动避免提交
+
+# 生成物 / 导出文件
+*.docx
+*.doc
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.avi
+*.srt
+*.log
+
+# 系统与编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 环境变量与敏感密钥
+.env
+.env.*
+!.env.example
+!.env.template
